@@ -19,3 +19,6 @@ checkpoints/
 .ipynb_checkpoints/
 # Bobot model hasil fine-tuning (unduh dari Google Drive, lihat README)
 model/
+
+# daftar video uji kuliah asli dibutuhkan uji_api.py, jadi tetap ikut ke repo
+!uji_kuliah_asli/daftar_video.csv
